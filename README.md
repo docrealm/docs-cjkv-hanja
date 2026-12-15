@@ -103,3 +103,4 @@ KS X (Korean Industrial Standards - Information)
     - https://www.unicode.org/notes/tn50/
 - [:link: 韓国의-略字制定史](https://sites.google.com/view/lingfount/調査/韓国의-略字制定史)
 - 金熙楨（김희정）, 敎育用 基礎漢字의 略字化를 爲한 比較硏究 (1976)
+- https://github.com/adobe-type-tools/Adobe-KR
